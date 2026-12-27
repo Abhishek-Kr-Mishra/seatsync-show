@@ -1,0 +1,67 @@
+# ==========================
+# Node.js / React
+# ==========================
+
+node_modules/
+dist/
+.next/
+coverage/
+.npm/
+.nvmrc
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# ==========================
+# Java / Spring Boot
+# ==========================
+
+*.class
+*.jar
+*.war
+*.ear
+.java-version
+
+target/
+.gradle/
+
+# ==========================
+# Build output (frontend + backend)
+# ==========================
+
+build/
+
+# ==========================
+# IDEs
+# ==========================
+
+.idea/
+*.iml
+.vscode/
+.project
+.classpath
+.settings/
+
+# ==========================
+# Logs
+# ==========================
+
+*.log
+logs/
+
+# ==========================
+# OS generated files
+# ==========================
+
+.DS_Store
+Thumbs.db
+
+# ==========================
+# Temporary files
+# ==========================
+
+*.tmp
+*.swp
+*.bak
